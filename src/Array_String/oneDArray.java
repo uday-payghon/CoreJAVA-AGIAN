@@ -27,9 +27,9 @@ public class oneDArray
         ArrInp= TakesInputArr(ArrInp);
 
         //Runt the array again
-        for(int i=0;i<ArrInp.length;i++)
+        for (int ele:ArrInp)
         {
-            System.out.print(ArrInp[i]+"  ");
+            System.out.print(ele+" ");
         }
     }
     static int[] TakesInputArr(int[] Arr)
